@@ -1,0 +1,19 @@
+{
+    "name": "eyp/eyp-php",
+    "description": "Framework-independent building blocks for e-Yazisma packages",
+    "type": "library",
+    "require": {
+        "php": "^8.2",
+        "ext-dom": "*",
+        "ext-libxml": "*",
+        "ext-zip": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Eyp\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
